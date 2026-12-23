@@ -19,9 +19,13 @@ The distinction matters to me: I want the code I write and the work I explore wi
 
 - **[Halt and Catch the Spy](https://apps.apple.com/app/halt-and-catch-the-spy/id6801792569)** — Social deduction party game for iOS, built with React Native: gesture-driven card reveals, in-app purchases, and offline-first state. Published on the App Store, the source is private.
 
-### Backend and networking
+### Go packages
 
 - **[relay](https://github.com/M1ralai/relay)** — Topic-based pub/sub server in C, [published as a Go package](https://pkg.go.dev/github.com/M1ralai/relay). I wrote the first version by hand, then extended it with substantial AI assistance: worker threads, at-least-once delivery, persistence, and CI on Linux, macOS and Windows.
+- **[trexec](https://github.com/M1ralai/trexec)** — [Go package](https://pkg.go.dev/github.com/Chokqu/trexec) that stops, monitors and cleans up whole process trees instead of a single process, on Linux, macOS and Windows. Built with substantial AI assistance.
+
+### Backend and networking
+
 - **notly** — Modular Go backend with PostgreSQL, authentication, WebSockets, Google Calendar OAuth, and observability. The app is coming soon, the source is private.
 - **[multiplayer-snake](https://github.com/M1ralai/multiplayer-snake)** — C++20 peer-to-peer networking prototype with UDP communication and a tick-based simulation.
 - **[DFS](https://github.com/M1ralai/DFS)** — Distributed storage control-plane experiment covering heartbeats, chunk placement, and replica metadata.
