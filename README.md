@@ -22,7 +22,7 @@ The distinction matters to me: I want the code I write and the work I explore wi
 ### Go packages
 
 - **[relay](https://github.com/M1ralai/relay)** — Topic-based pub/sub server in C, [published as a Go package](https://pkg.go.dev/github.com/M1ralai/relay). I wrote the first version by hand, then extended it with substantial AI assistance: worker threads, at-least-once delivery, persistence, and CI on Linux, macOS and Windows.
-- **[trexec](https://github.com/M1ralai/trexec)** — [Go package](https://pkg.go.dev/github.com/Chokqu/trexec) that stops, monitors and cleans up whole process trees instead of a single process, on Linux, macOS and Windows. Built with substantial AI assistance.
+- **[trexec](https://github.com/M1ralai/trexec)** — [Go package](https://pkg.go.dev/github.com/M1ralai/trexec) that runs a command and stops the processes it started, not only the first one, on Linux, macOS and Windows. Built with substantial AI assistance.
 
 ### Backend and networking
 
