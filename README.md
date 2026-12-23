@@ -18,6 +18,7 @@ The distinction matters to me: I want the code I write and the work I explore wi
 
 ### Backend and networking
 
+- **[relay](https://github.com/M1ralai/relay)** — Topic-based pub/sub server in C, [published as a Go package](https://pkg.go.dev/github.com/M1ralai/relay). I wrote the first version by hand, then extended it with substantial AI assistance: worker threads, at-least-once delivery, persistence, and CI on Linux, macOS and Windows.
 - **[notly-api](https://github.com/M1ralai/notly-api)** — Modular Go backend with PostgreSQL, authentication, WebSockets, Google Calendar OAuth, and observability.
 - **[multiplayer-snake](https://github.com/M1ralai/multiplayer-snake)** — C++20 peer-to-peer networking prototype with UDP communication and a tick-based simulation.
 - **[DFS](https://github.com/M1ralai/DFS)** — Distributed storage control-plane experiment covering heartbeats, chunk placement, and replica metadata.
