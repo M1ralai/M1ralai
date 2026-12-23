@@ -8,8 +8,7 @@ I mostly work with **Go, C, C++, and Rust**, building things to understand what 
 
 | Account / organization | What you'll find |
 | --- | --- |
-| **[M1ralai](https://github.com/M1ralai)** | My own software projects, backend services, and networking experiments. |
-| **[choplib](https://github.com/choplib)** | Small, primarily C-based libraries and low-level experiments I implement to learn how the building blocks work. |
+| **[M1ralai](https://github.com/M1ralai)** | My own software projects, backend services, networking experiments, and small C libraries I implement to learn how the building blocks work. |
 | **[Chokqu](https://github.com/Chokqu)** | AI-assisted coding experiments, rapid prototypes, and projects exploring what AI tools can build. Work there is intentionally separate from my personally implemented projects. |
 
 The distinction matters to me: I want the code I write and the work I explore with AI to be easy to tell apart.
@@ -23,13 +22,13 @@ The distinction matters to me: I want the code I write and the work I explore wi
 - **[multiplayer-snake](https://github.com/M1ralai/multiplayer-snake)** — C++20 peer-to-peer networking prototype with UDP communication and a tick-based simulation.
 - **[DFS](https://github.com/M1ralai/DFS)** — Distributed storage control-plane experiment covering heartbeats, chunk placement, and replica metadata.
 
-### Low-level work at choplib
+### Low-level work in C
 
-- **[http](https://github.com/choplib/http)** — Experimental HTTP/1.1 server in C, exploring non-blocking I/O, event loops, request parsing, routing, and middleware.
-- **[http-workers](https://github.com/choplib/http-workers)** — Unfinished worker-pool TCP server experiment using pthreads, a bounded queue, and socket handling.
-- **[channel](https://github.com/choplib/channel)** — Bounded channel experiment in C using a circular buffer, mutex, and condition variables.
-- **[dynamic-array](https://github.com/choplib/dynamic-array)** — Generic dynamic array with configurable capacity growth.
-- **[arena-allocator](https://github.com/choplib/arena-allocator)** — Fixed-size-block arena allocator exploring bump allocation, alignment, and bulk memory management.
+- **[http](https://github.com/M1ralai/http)** — Experimental HTTP/1.1 server in C, exploring non-blocking I/O, event loops, request parsing, routing, and middleware.
+- **[http-workers](https://github.com/M1ralai/http-workers)** — Unfinished worker-pool TCP server experiment using pthreads, a bounded queue, and socket handling.
+- **[channel](https://github.com/M1ralai/channel)** — Bounded channel experiment in C using a circular buffer, mutex, and condition variables.
+- **[dynamic-array](https://github.com/M1ralai/dynamic-array)** — Generic dynamic array with configurable capacity growth.
+- **[arena-allocator](https://github.com/M1ralai/arena-allocator)** — Fixed-size-block arena allocator exploring bump allocation, alignment, and bulk memory management.
 
 These are **learning projects**, not claims of production-ready libraries. I prefer understanding a small implementation end to end over adding features just to make it look more impressive.
 
