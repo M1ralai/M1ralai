@@ -15,10 +15,14 @@ The distinction matters to me: I want the code I write and the work I explore wi
 
 ## Selected projects
 
+### On the App Store
+
+- **[Halt and Catch the Spy](https://apps.apple.com/app/halt-and-catch-the-spy/id6801792569)** — Social deduction party game for iOS, built with React Native: gesture-driven card reveals, in-app purchases, and offline-first state. Published on the App Store, the source is private.
+
 ### Backend and networking
 
 - **[relay](https://github.com/M1ralai/relay)** — Topic-based pub/sub server in C, [published as a Go package](https://pkg.go.dev/github.com/M1ralai/relay). I wrote the first version by hand, then extended it with substantial AI assistance: worker threads, at-least-once delivery, persistence, and CI on Linux, macOS and Windows.
-- **[notly-api](https://github.com/M1ralai/notly-api)** — Modular Go backend with PostgreSQL, authentication, WebSockets, Google Calendar OAuth, and observability.
+- **notly** — Modular Go backend with PostgreSQL, authentication, WebSockets, Google Calendar OAuth, and observability. The app is coming soon, the source is private.
 - **[multiplayer-snake](https://github.com/M1ralai/multiplayer-snake)** — C++20 peer-to-peer networking prototype with UDP communication and a tick-based simulation.
 - **[DFS](https://github.com/M1ralai/DFS)** — Distributed storage control-plane experiment covering heartbeats, chunk placement, and replica metadata.
 
@@ -34,7 +38,6 @@ These are **learning projects**, not claims of production-ready libraries. I pre
 
 ### Other experiments
 - **[chip-8](https://github.com/M1ralai/chip-8)** — Terminal-based CHIP-8 interpreter written in C, implementing instruction decoding, register and stack operations, sprite rendering, keyboard input, and CPU/timer scheduling without external graphics libraries.
-- **[spy](https://github.com/M1ralai/spy)** — React Native party game exploring gesture-driven interfaces, in-app purchases, and offline-first state.
 - **[Chokqu](https://github.com/Chokqu)** — A separate home for experiments made with substantial AI assistance. I use it to try ideas, investigate AI-assisted development workflows, and see what those tools can—and cannot—do.
 
 ## Currently exploring
