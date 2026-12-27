@@ -31,11 +31,9 @@ I mostly work with **Go, C, C++, and Rust**, building things to understand what 
 - **[channel](https://github.com/M1ralai/channel)** — Bounded channel experiment in C using a circular buffer, mutex, and condition variables.
 - **[dynamic-array](https://github.com/M1ralai/dynamic-array)** — Generic dynamic array with configurable capacity growth.
 - **[arena-allocator](https://github.com/M1ralai/arena-allocator)** — Fixed-size-block arena allocator exploring bump allocation, alignment, and bulk memory management.
+- **[chip-8](https://github.com/M1ralai/chip-8)** — Terminal-based CHIP-8 interpreter written in C, implementing instruction decoding, register and stack operations, sprite rendering, keyboard input, and CPU/timer scheduling without external graphics libraries.
 
 These are **learning projects**, not claims of production-ready libraries. I prefer understanding a small implementation end to end over adding features just to make it look more impressive.
-
-### Other experiments
-- **[chip-8](https://github.com/M1ralai/chip-8)** — Terminal-based CHIP-8 interpreter written in C, implementing instruction decoding, register and stack operations, sprite rendering, keyboard input, and CPU/timer scheduling without external graphics libraries.
 
 ## Currently exploring
 
