@@ -12,7 +12,7 @@ I mostly work with **Go, C, C++, and Rust**, building things to understand what 
 
 ### On the web
 
-- **[asciiflora](https://asciiflora.com)** — Free web studio for animated ASCII art: flowers, butterflies and cards drawn with your own words, exported as MP4 or shared as a link. A Python engine runs in the browser through WebAssembly, and an MCP server lets AI assistants make pieces too. Built with substantial AI assistance, the source is private.
+- **[asciiflora](https://asciiflora.com)** — Free web studio for animated ASCII art: flowers, butterflies and cards drawn with your own words, exported as MP4 or shared as a link. A Python engine, compiled to JavaScript, draws in the browser, and an MCP server lets AI assistants make pieces too. Built with substantial AI assistance. [Source on GitHub](https://github.com/M1ralai/asciiflora), free for noncommercial use with credit.
 
 ### Go packages
 
